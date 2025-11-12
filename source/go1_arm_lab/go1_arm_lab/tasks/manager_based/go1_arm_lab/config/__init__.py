@@ -12,7 +12,7 @@ from . import agents
 ##
 
 gym.register(
-    id="Isaac-widowgo1-flat",
+    id="Isaac-go2d1-Flat",
     entry_point="go1_arm_lab.env.manager_env:ManagerRLEnv",
     disable_env_checker=True,
     kwargs={
@@ -22,7 +22,7 @@ gym.register(
 )
 
 gym.register(
-    id="Isaac-widowgo1-flat-play",
+    id="Isaac-go2d1-Flat-Play",
     entry_point="go1_arm_lab.env.manager_env:ManagerRLEnv",
     disable_env_checker=True,
     kwargs={
@@ -32,7 +32,7 @@ gym.register(
 )
 
 gym.register(
-    id="Isaac-widowgo1-rough",
+    id="Isaac-go2d1-Rough",
     entry_point="go1_arm_lab.env.manager_env:ManagerRLEnv",
     disable_env_checker=True,
     kwargs={
@@ -43,7 +43,7 @@ gym.register(
 
 
 gym.register(
-    id="Isaac-widowgo1-rough-play",
+    id="Isaac-go2d1-Rough-Play",
     entry_point="go1_arm_lab.env.manager_env:ManagerRLEnv",
     disable_env_checker=True,
     kwargs={

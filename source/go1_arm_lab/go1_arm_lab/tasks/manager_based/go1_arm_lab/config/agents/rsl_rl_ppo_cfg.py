@@ -61,7 +61,7 @@ class Go1ArmFlatPPORunnerCfg(Go1ArmRslRlOnPolicyRunnerCfg):
     num_steps_per_env = 24
     max_iterations = 15000
     save_interval = 1000
-    experiment_name = "widowgo1_flat"
+    experiment_name = "go2d1_flat"
     empirical_normalization = False
     policy = Go1ArmRslRlPpoActorCriticCfg(
         init_noise_std=1.0,
@@ -76,6 +76,17 @@ class Go1ArmFlatPPORunnerCfg(Go1ArmRslRlOnPolicyRunnerCfg):
         priv_encoder_dims = [32, 18],
         num_leg_actions = 12,
         num_arm_actions = 6,
+        #num_priv = 1 + 1  + 18 + 3 + 4,
+        #num_hist = 10,
+        # num_prop =
+        #           + 3  # base_ang_vel
+        #           + 18 # joint_pos
+        #           + 18 # joint_vel
+        #           + 18 # actions
+        #           + 3  # velocity_commands
+        #           + 7  # pose_command
+        #           + 3, # projected_gravity
+        # init_std = [[1.0, 1.0, 1.0] * 4 + [1.0] * 6],
     )
     
     algorithm = Go1ArmRslRlPpoAlgorithmCfg(
@@ -102,7 +113,7 @@ class Go1ArmRoughPPORunnerCfg(Go1ArmRslRlOnPolicyRunnerCfg):
     num_steps_per_env = 24
     max_iterations = 10000
     save_interval = 500
-    experiment_name = "widowgo1_rough"
+    experiment_name = "go2d1_rough"
     empirical_normalization = False
     policy = Go1ArmRslRlPpoActorCriticCfg(
         init_noise_std=1.0,

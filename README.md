@@ -3,11 +3,11 @@
 ## Run the Code in Isaac Lab v2.2.1 (Oct, 2025)
 Train
 ```
-python scripts/local_rsl/train.py --task=Isaac-Flat-widowgo1 --headless --logger=wandb
+python scripts/local_rsl/train.py --task=Isaac-Flat-go2d1 --headless --logger=wandb
 ```
 Play
 ```
-python scripts/local_rsl/play.py --task=Isaac-Flat-widowgo1-Play
+python scripts/local_rsl/play.py --task=Isaac-Flat-go2d1-Play
 ```
 ## 📦 Installation
 
@@ -39,8 +39,8 @@ conda activate your_isaaclab_env
 cd /path/to/go1_arm_lab
 
 # Launch training (headless)
-python scripts/rsl_rl/train.py --task Isaac-widowgo1-flat --headless
-python scripts/rsl_rl/train.py --task Isaac-widowgo1-rough --headless
+python scripts/rsl_rl/train.py --task Isaac-go2d1-flat --headless
+python scripts/rsl_rl/train.py --task Isaac-go2d1-rough --headless
 ```
 
 #### Inference
@@ -55,8 +55,8 @@ conda activate your_isaaclab_env
 cd /path/to/go1_arm_lab
 
 # Run inference
-python scripts/rsl_rl/play.py --task Isaac-widowgo1-flat-play --num_envs 1
-python scripts/rsl_rl/play.py --task Isaac-widowgo1-rough-play --num_envs 1
+python scripts/rsl_rl/play.py --task Isaac-go2d1-flat-play --num_envs 1
+python scripts/rsl_rl/play.py --task Isaac-go2d1-rough-play --num_envs 1
 ```
 
 #### Sim2Sim
